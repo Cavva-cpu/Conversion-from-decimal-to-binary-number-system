@@ -1,4 +1,4 @@
-a = int(input("Введите число"))
+a = int(input("Введите число\n"))
 b = True
 spicok = []
 while b:
